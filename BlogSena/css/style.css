@@ -1,0 +1,510 @@
+/* ================================================
+   PALETA DE COLORES EXTRAÍDA DE LA IMAGEN
+   Marrón Chocolate · Crema · Naranja Tostado
+   ================================================
+
+   --principal   #8B3A0F   marrón chocolate
+   --oscuro      #6B2D0A   marrón oscuro (nav)
+   --acento      #C0622A   naranja tostado (h2, h3)
+   --fondo       #FAF3E8   crema claro (body)
+   --tarjeta     #FFFFFF   blanco (secciones)
+   --fondo-lista #FDF0DC   crema cálido (listas)
+   --texto       #2B1A0E   marrón muy oscuro
+   --borde       #E8D5B7   beige suave
+   ================================================ */
+
+:root {
+    --principal  : #8B3A0F;
+    --oscuro     : #6B2D0A;
+    --acento     : #C0622A;
+    --fondo      : #FAF3E8;
+    --tarjeta    : #FFFFFF;
+    --fondo-lista: #FDF0DC;
+    --texto      : #2B1A0E;
+    --borde      : #E8D5B7;
+    --fondo-form : #FDF6EE;
+}
+
+/* ================================================
+   RESET GENERAL
+   ================================================ */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================================================
+   BODY GENERAL
+   ================================================ */
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    line-height: 1.7;
+    background: var(--fondo);
+    color: var(--texto);
+}
+
+/* ================================================
+   HEADER
+   ================================================ */
+header {
+    background: var(--fondo);
+    color: var(--principal);
+    text-align: center;
+    padding: 30px 20px 20px;
+    border-bottom: 4px solid var(--principal);
+}
+
+header h1 {
+    font-size: 30px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: var(--principal);
+    text-transform: uppercase;
+}
+
+header p, header em, header i {
+    color: var(--acento);
+    font-style: italic;
+    font-size: 15px;
+    margin-top: 8px;
+    display: block;
+}
+
+/* ================================================
+   NAVIGATION
+   ================================================ */
+nav {
+    background: var(--oscuro);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 6px 0;
+}
+
+nav li {
+    margin: 4px;
+}
+
+nav a {
+    color: #F5DFC0;
+    text-decoration: none;
+    padding: 9px 18px;
+    display: block;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 15px;
+    font-family: Georgia, serif;
+    letter-spacing: 0.3px;
+    transition: background 0.2s, color 0.2s;
+}
+
+nav a:hover {
+    background: var(--acento);
+    color: white;
+}
+
+/* ================================================
+   MAIN CONTENT
+   ================================================ */
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 24px 20px;
+}
+
+/* ================================================
+   SECTIONS AND ARTICLES
+   ================================================ */
+section, article {
+    background: var(--tarjeta);
+    padding: 24px 28px;
+    margin-bottom: 24px;
+    border-radius: 10px;
+    border: 1px solid var(--borde);
+    border-left: 5px solid var(--acento);
+    box-shadow: 0 2px 10px rgba(139,58,15,0.07);
+}
+
+/* Línea separadora interna para secciones */
+section h2 + p,
+section h2 + ul,
+section h2 + ol {
+    border-top: 1px solid var(--borde);
+    padding-top: 14px;
+    margin-top: 4px;
+}
+
+/* ================================================
+   HEADINGS
+   ================================================ */
+h2 {
+    color: var(--acento);
+    margin-bottom: 14px;
+    font-size: 21px;
+    font-weight: 800;
+    font-family: Georgia, serif;
+}
+
+h3 {
+    margin-top: 16px;
+    margin-bottom: 6px;
+    color: var(--principal);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+/* ================================================
+   LISTS
+   ================================================ */
+ul, ol {
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+li::marker {
+    color: var(--acento);
+}
+
+/* ================================================
+   TABLES
+   ================================================ */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    border: 1px solid var(--borde);
+    padding: 11px 14px;
+    text-align: left;
+}
+
+thead {
+    background: var(--principal);
+    color: white;
+    font-weight: 700;
+}
+
+tbody tr:nth-child(even) {
+    background: var(--fondo-lista);
+}
+
+tbody tr:hover {
+    background: #F5E6D0;
+}
+
+/* ================================================
+   FORMS
+   ================================================ */
+form {
+    background: var(--fondo-form);
+    padding: 22px;
+    border-radius: 10px;
+    border: 1px solid var(--borde);
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-weight: 700;
+    color: var(--principal);
+    font-family: Georgia, serif;
+}
+
+input, textarea, select {
+    width: 100%;
+    max-width: 420px;
+    padding: 9px 12px;
+    border: 1px solid var(--borde);
+    border-radius: 6px;
+    margin-bottom: 10px;
+    background: white;
+    color: var(--texto);
+    font-size: 15px;
+    font-family: Georgia, serif;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-color: var(--acento);
+    box-shadow: 0 0 0 3px rgba(192,98,42,0.15);
+}
+
+button {
+    background: var(--principal);
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    font-family: Georgia, serif;
+    transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+    background: var(--oscuro);
+    transform: translateY(-1px);
+}
+
+/* ================================================
+   MULTIMEDIA
+   ================================================ */
+img {
+    max-width: 100%;
+    height: auto;
+    margin: 15px 0;
+    border-radius: 8px;
+    border: 2px solid var(--borde);
+}
+
+video, audio, iframe {
+    max-width: 100%;
+    margin: 15px 0;
+}
+
+/* Video específico con rotación (para móviles o ajustes) */
+video {
+    transform: rotate(-90deg);
+    width: 300px;
+    height: 400px;
+    display: block;
+    margin: auto;
+}
+
+/* ================================================
+   FOOTER
+   ================================================ */
+footer {
+    background: var(--oscuro);
+    color: #F5DFC0;
+    text-align: center;
+    padding: 18px;
+    margin-top: 24px;
+    border-top: 4px solid var(--acento);
+    font-family: Georgia, serif;
+    font-weight: 600;
+}
+
+/* ================================================
+   SECTION UL - Fondo crema cálido
+   ================================================ */
+section ul {
+    background: var(--fondo-lista);
+    padding: 16px 20px;
+    border-radius: 8px;
+    border: 1px solid var(--borde);
+    list-style: disc;
+    margin-left: 0;
+}
+
+section ul li {
+    margin-bottom: 10px;
+    padding-left: 4px;
+}
+
+/* ================================================
+   DEFINITIONS (DL)
+   ================================================ */
+dl {
+    margin-top: 10px;
+}
+
+dt {
+    font-weight: 800;
+    color: var(--acento);
+    margin-top: 12px;
+}
+
+dd {
+    margin-left: 16px;
+    margin-bottom: 8px;
+}
+
+/* ================================================
+   HAMBURGER MENU BUTTON
+   ================================================ */
+.menu-toggle {
+    display: none;
+    background: var(--oscuro);
+    color: #F5DFC0;
+    border: none;
+    font-size: 22px;
+    padding: 10px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+}
+
+/* ================================================
+   RESPONSIVE DESIGN
+   ================================================ */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 22px;
+        letter-spacing: 1px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        flex-direction: column;
+        background: var(--oscuro);
+    }
+
+    .menu.activo {
+        display: flex;
+    }
+
+    .menu li {
+        text-align: center;
+        border-top: 1px solid rgba(255,255,255,0.1);
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        width: 100%;
+        text-align: center;
+    }
+
+    main {
+        padding: 14px;
+    }
+
+    section, article {
+        padding: 16px 14px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+}
+
+/* ================================================
+   AJUSTES PARA RADIO BUTTONS Y CHECKBOXES
+   (Género e Intereses del formulario)
+   ================================================ */
+
+/* Evita que los radio y checkbox ocupen todo el ancho */
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+}
+
+/* Convierte el label en contenedor flexible */
+label:has(input[type="radio"]),
+label:has(input[type="checkbox"]) {
+    display: flex;        /* Coloca elementos en fila */
+    align-items: center;  /* Alinea verticalmente */
+    gap: 8px;             /* Espacio entre botón y texto */
+    margin-bottom: 6px;   /* Espacio entre opciones */
+}
+
+/* Espacio entre botón y texto */
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 6px;
+}
+
+/* Separa títulos "Género" e "Intereses" de las opciones */
+form p strong {
+    display: block;
+    margin-bottom: 8px;
+}
+
+/* ================================================
+   BOTONES ADICIONALES
+   ================================================ */
+
+/* Botón para subir arriba */
+#btnArriba {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    border: none;
+    background: #333;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    display: none;
+}
+
+#btnArriba:hover {
+    background: #555;
+}
+
+/* Modal de resumen del formulario */
+.resumen {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    display: none;
+    width: 300px;
+    z-index: 1000;
+}
+
+.resumen h3 {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.resumen p {
+    margin: 5px 0;
+}
+
+.resumen button {
+    margin-top: 10px;
+    padding: 8px 15px;
+    border: none;
+    background: #333;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#navbar{
+    position:sticky;
+    top:0;
+    transition:transform 0.3s ease;
+    z-index:1000;
+}
+
+#navbar.oculto{
+    transform:translateY(-100%);
+}

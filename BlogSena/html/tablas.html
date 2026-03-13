@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta tags and title -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablas HTML</title>
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <!-- Menu toggle button -->
+    <button class="menu-toggle">☰</button>
+
+    <!-- Navigation menu -->
+    <nav id="navbar">
+        <ul class="menu">
+            <li><a href="index.html#titulos">Títulos</a></li>
+            <li><a href="listas.html">Listas</a></li>
+            <li><a href="formularios.html">Formularios</a></li>
+            <li><a href="tablas.html">Tablas</a></li>
+            <li><a href="multimedia.html">Multimedia</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main content -->
+    <main>
+        <!-- Article: Tables in HTML -->
+        <article id="tablas">
+            <h2>Las Tablas en HTML</h2>
+            <p>Las tablas sirven para mostrar información organizada en filas y columnas. Se utilizan mucho para mostrar datos como precios, horarios o comparaciones.</p>
+
+            <hr>
+
+            <h3>¿Qué es una Tabla? - &lt;table&gt;</h3>
+            <p>La etiqueta <strong>&lt;table&gt;</strong> es el contenedor principal de una tabla. Dentro se utilizan otras etiquetas para organizar la información.</p>
+
+            <p>Estructura básica:</p>
+            <ul>
+                <li><strong>&lt;table&gt;</strong> → Contenedor principal</li>
+                <li><strong>&lt;thead&gt;</strong> → Encabezado de la tabla</li>
+                <li><strong>&lt;tbody&gt;</strong> → Contenido de la tabla</li>
+                <li><strong>&lt;tr&gt;</strong> → Fila</li>
+                <li><strong>&lt;th&gt;</strong> → Encabezado de columna</li>
+                <li><strong>&lt;td&gt;</strong> → Celda con datos</li>
+            </ul>
+
+            <hr>
+
+            <h3>Ejemplo Práctico - Tabla de Cursos</h3>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Curso</th>
+                        <th>Duración</th>
+                        <th>Horario</th>
+                        <th>Precio</th>
+                        <th>Nivel</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HTML Básico</td>
+                        <td>4 semanas</td>
+                        <td>Lunes a Viernes 10am</td>
+                        <td>$99</td>
+                        <td>Principiante</td>
+                    </tr>
+                    <tr>
+                        <td>CSS Avanzado</td>
+                        <td>6 semanas</td>
+                        <td>Martes y Jueves 2pm</td>
+                        <td>$149</td>
+                        <td>Intermedio</td>
+                    </tr>
+                    <tr>
+                        <td>JavaScript</td>
+                        <td>8 semanas</td>
+                        <td>Lunes a Viernes 6pm</td>
+                        <td>$199</td>
+                        <td>Avanzado</td>
+                    </tr>
+                    <tr>
+                        <td>React</td>
+                        <td>10 semanas</td>
+                        <td>Sábados 9am</td>
+                        <td>$249</td>
+                        <td>Avanzado</td>
+                    </tr>
+                    <tr>
+                        <td>Python</td>
+                        <td>5 semanas</td>
+                        <td>Miércoles y Viernes 7pm</td>
+                        <td>$129</td>
+                        <td>Principiante</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <hr>
+
+            <h3>Comparación de Lenguajes</h3>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Lenguaje</th>
+                        <th>Utilidad</th>
+                        <th>Dificultad</th>
+                        <th>Demanda</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HTML</td>
+                        <td>Estructura de páginas web</td>
+                        <td>Muy fácil</td>
+                        <td>Alta</td>
+                    </tr>
+                    <tr>
+                        <td>CSS</td>
+                        <td>Diseño de páginas</td>
+                        <td>Fácil</td>
+                        <td>Alta</td>
+                    </tr>
+                    <tr>
+                        <td>JavaScript</td>
+                        <td>Interactividad web</td>
+                        <td>Media</td>
+                        <td>Muy alta</td>
+                    </tr>
+                    <tr>
+                        <td>Python</td>
+                        <td>Datos e inteligencia artificial</td>
+                        <td>Media</td>
+                        <td>Muy alta</td>
+                    </tr>
+                    <tr>
+                        <td>Java</td>
+                        <td>Aplicaciones empresariales</td>
+                        <td>Difícil</td>
+                        <td>Alta</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <hr>
+
+            <h3>Etiquetas Importantes</h3>
+            <dl>
+                <dt><strong>&lt;table&gt;</strong></dt>
+                <dd>Contenedor principal que define una tabla.</dd>
+                <dt><strong>&lt;thead&gt;</strong></dt>
+                <dd>Contiene los encabezados de la tabla.</dd>
+                <dt><strong>&lt;tbody&gt;</strong></dt>
+                <dd>Contiene las filas con los datos.</dd>
+                <dt><strong>&lt;tr&gt;</strong></dt>
+                <dd>Define una fila dentro de la tabla.</dd>
+                <dt><strong>&lt;th&gt;</strong></dt>
+                <dd>Celda de encabezado. Normalmente aparece en negrita.</dd>
+                <dt><strong>&lt;td&gt;</strong></dt>
+                <dd>Celda donde se colocan los datos.</dd>
+            </dl>
+
+            <hr>
+
+            <h3>Diferencia entre &lt;th&gt; y &lt;td&gt;</h3>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Elemento</th>
+                        <th>Uso</th>
+                        <th>Apariencia</th>
+                        <th>Ejemplo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>&lt;th&gt;</td>
+                        <td>Títulos de columnas</td>
+                        <td>Negrita y centrado</td>
+                        <td>Nombre, Edad</td>
+                    </tr>
+                    <tr>
+                        <td>&lt;td&gt;</td>
+                        <td>Datos normales</td>
+                        <td>Texto normal</td>
+                        <td>Juan, 25</td>
+                    </tr>
+                </tbody>
+            </table>
+        </article>
+               <button id="btnArriba">↑ Subir</button>
+    </main>
+
+    <!-- Link to external JavaScript -->
+    <script src="../js/script.js"></script>
+</body>
+</html>

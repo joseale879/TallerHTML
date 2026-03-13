@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Meta tags and title -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedia en HTML</title>
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <!-- Menu toggle button -->
+    <button class="menu-toggle">☰</button>
+
+    <!-- Navigation menu -->
+    <nav id="navbar">
+        <ul class="menu">
+            <li><a href="index.html#titulos">Títulos</a></li>
+            <li><a href="listas.html">Listas</a></li>
+            <li><a href="formularios.html">Formularios</a></li>
+            <li><a href="tablas.html">Tablas</a></li>
+            <li><a href="multimedia.html">Multimedia</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main content -->
+    <main>
+        <!-- Article: Multimedia in HTML -->
+        <article id="multimedia">
+            <h2>Multimedia en HTML</h2>
+            <p>Las etiquetas de multimedia permiten agregar <strong>imágenes, audio y video</strong> a tus páginas web. Son fundamentales para crear sitios <em>modernos e interactivos</em>.</p>
+
+            <hr>
+
+            <h3>¿Qué es Multimedia?</h3>
+            <p>La multimedia incluye <strong>elementos visuales y sonoros</strong> que hacen tu página más <em>atractiva</em> e interesante.</p>
+
+            <p><strong>Etiquetas principales de multimedia:</strong></p>
+            <ul>
+                <li><strong>&lt;img&gt;</strong> - Insertar imágenes (JPG, PNG, GIF)</li>
+                <li><strong>&lt;audio&gt;</strong> - Insertar archivos de audio (MP3, WAV)</li>
+                <li><strong>&lt;video&gt;</strong> - Insertar videos (MP4, WebM)</li>
+                <li><strong>&lt;source&gt;</strong> - Especifica la ruta del archivo multimedia</li>
+                <li><strong>&lt;iframe&gt;</strong> - Incrusta páginas externas como YouTube o mapas</li>
+            </ul>
+
+            <hr>
+
+            <h3>Imágenes - &lt;img&gt;</h3>
+            <p>La etiqueta <strong>&lt;img&gt;</strong> sirve para mostrar imágenes en tu página. Es una etiqueta vacía (no tiene cierre).</p>
+
+            <p><strong>Atributos importantes:</strong></p>
+            <ul>
+                <li><strong>src</strong> → Ruta de la imagen</li>
+                <li><strong>alt</strong> → Texto alternativo si la imagen no carga</li>
+                <li><strong>width</strong> → Ancho de la imagen</li>
+                <li><strong>height</strong> → Alto de la imagen</li>
+            </ul>
+
+            <p><strong>Ejemplo:</strong></p>
+            <img src="../img/pikachu.webp" alt="Agregar imagen aquí" width="300" height="200">
+
+            <hr>
+
+            <h3>Audio - &lt;audio&gt;</h3>
+            <p>La etiqueta <strong>&lt;audio&gt;</strong> permite insertar archivos de sonido.</p>
+
+            <p><strong>Atributos principales:</strong></p>
+            <ul>
+                <li><strong>controls</strong> → Muestra los controles de reproducción</li>
+                <li><strong>autoplay</strong> → El audio inicia automáticamente</li>
+                <li><strong>loop</strong> → Repite el audio continuamente</li>
+            </ul>
+
+            <p><strong>Ejemplo:</strong></p>
+            <audio controls>
+                <source src="../sounds/pikachu-pika-pika-sound-fx.mp3" type="audio/mpeg">
+                Tu navegador no soporta audio HTML
+            </audio>
+
+            <hr>
+
+            <h3>Video - &lt;video&gt;</h3>
+            <p>La etiqueta <strong>&lt;video&gt;</strong> permite insertar videos en la página.</p>
+
+            <p><strong>Atributos principales:</strong></p>
+            <ul>
+                <li><strong>controls</strong> → Controles de reproducción</li>
+                <li><strong>width</strong> → Ancho del video</li>
+                <li><strong>height</strong> → Alto del video</li>
+                <li><strong>poster</strong> → Imagen de portada antes de reproducir</li>
+            </ul>
+
+            <p><strong>Ejemplo:</strong></p>
+            <video controls width="400">
+                <source src="../video/ssstik.io_1772799192330.mp4" type="video/mp4">
+                Tu navegador no soporta video HTML
+            </video>
+
+            <hr>
+
+            <h3>Iframe - &lt;iframe&gt;</h3>
+            <p>La etiqueta <strong>&lt;iframe&gt;</strong> permite incrustar contenido de otros sitios web como videos de YouTube o mapas.</p>
+
+            <p><strong>Atributos principales:</strong></p>
+            <ul>
+                <li><strong>src</strong> → URL del contenido</li>
+                <li><strong>width</strong> → Ancho del iframe</li>
+                <li><strong>height</strong> → Alto del iframe</li>
+            </ul>
+
+            <p><strong>Ejemplo:</strong></p>
+            <iframe width="400" height="300" src="https://getbootstrap.com/"></iframe>
+
+            <hr>
+
+            <h3>Glosario de etiquetas</h3>
+            <dl>
+                <dt><strong>&lt;img&gt;</strong></dt>
+                <dd>Etiqueta para insertar imágenes.</dd>
+
+                <dt><strong>&lt;audio&gt;</strong></dt>
+                <dd>Permite reproducir archivos de sonido en la página.</dd>
+
+                <dt><strong>&lt;video&gt;</strong></dt>
+                <dd>Permite reproducir videos dentro del sitio web.</dd>
+
+                <dt><strong>&lt;source&gt;</strong></dt>
+                <dd>Define el archivo multimedia usado por audio o video.</dd>
+
+                <dt><strong>&lt;iframe&gt;</strong></dt>
+                <dd>Permite incrustar contenido externo dentro de la página.</dd>
+            </dl>
+        </article>
+               <button id="btnArriba">↑ Subir</button>
+    </main>
+
+    <!-- Link to external JavaScript -->
+    <script src="../js/script.js"></script>
+</body>
+</html>

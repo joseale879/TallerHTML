@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta tags and title -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <!-- Menu toggle button -->
+    <button class="menu-toggle">☰</button>
+
+    <!-- Navigation menu -->
+    <nav id="navbar">
+        <ul class="menu">
+            <li><a href="index.html#titulos">Títulos</a></li>
+            <li><a href="listas.html">Listas</a></li>
+            <li><a href="formularios.html">Formularios</a></li>
+            <li><a href="tablas.html">Tablas</a></li>
+            <li><a href="multimedia.html">Multimedia</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main content -->
+    <main>
+        <!-- Section: Types of Input -->
+        <section>
+            <h3>Tipos de Input</h3>
+            <p>Estos son algunos tipos de input que existen en HTML:</p>
+            <ul>
+                <li><strong>text</strong> - Campo de texto simple</li>
+                <li><strong>email</strong> - Campo para correos electrónicos</li>
+                <li><strong>password</strong> - Campo que oculta lo que escribes</li>
+                <li><strong>number</strong> - Campo para números</li>
+                <li><strong>date</strong> - Selector de fechas</li>
+                <li><strong>radio</strong> - Permite elegir una sola opción</li>
+                <li><strong>checkbox</strong> - Permite elegir varias opciones</li>
+                <li><strong>file</strong> - Permite subir archivos</li>
+                <li><strong>submit</strong> - Botón para enviar formulario</li>
+            </ul>
+        </section>
+
+        <!-- Section: Important Tags -->
+        <section>
+            <h3>Etiquetas importantes</h3>
+            <dl>
+                <dt>form</dt>
+                <dd>Es el contenedor principal del formulario.</dd>
+                <dt>label</dt>
+                <dd>Sirve para describir cada campo.</dd>
+                <dt>input</dt>
+                <dd>Permite ingresar información.</dd>
+                <dt>textarea</dt>
+                <dd>Campo para escribir textos largos.</dd>
+                <dt>select</dt>
+                <dd>Lista desplegable de opciones.</dd>
+                <dt>option</dt>
+                <dd>Es cada opción dentro del select.</dd>
+                <dt>button</dt>
+                <dd>Botón para realizar acciones.</dd>
+                <dt>fieldset</dt>
+                <dd>Agrupa campos dentro de un recuadro.</dd>
+                <dt>legend</dt>
+                <dd>Título del grupo de campos.</dd>
+            </dl>
+        </section>
+
+        <!-- Article: Forms in HTML -->
+        <article id="formularios">
+            <h2>Formularios en HTML</h2>
+            <p>Los formularios permiten recoger información de los usuarios. Se utilizan para registros, contactos o inicios de sesión.</p>
+
+            <h3>Ejemplo de formulario</h3>
+
+            <fieldset>
+                <legend>Formulario de registro</legend>
+
+                <form>
+                    <!-- Name field -->
+                    <p>
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" placeholder="Escribe tu nombre">
+                    </p>
+
+                    <!-- Email field -->
+                    <p>
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" placeholder="correo@email.com">
+                    </p>
+
+                    <!-- Password field -->
+                    <p>
+                        <label for="contrasena">Contraseña</label>
+                        <input type="password" id="contrasena">
+                    </p>
+
+                    <!-- Age field -->
+                    <p>
+                        <label for="edad">Edad</label>
+                        <input type="number" id="edad" min="18" max="120">
+                    </p>
+
+                    <!-- Date of birth field -->
+                    <p>
+                        <label for="fecha">Fecha de nacimiento</label>
+                        <input type="date" id="fecha">
+                    </p>
+
+                    <!-- Gender radio buttons -->
+                    <p>
+                        <strong>Género</strong><br>
+                        <label><input type="radio" name="genero"> Masculino</label><br>
+                        <label><input type="radio" name="genero"> Femenino</label><br>
+                        <label><input type="radio" name="genero"> Prefiero no decir</label>
+                    </p>
+
+                    <!-- Interests checkboxes -->
+                    <p>
+                        <strong>Intereses</strong><br>
+                        <label><input type="checkbox"> HTML</label><br>
+                        <label><input type="checkbox"> CSS</label><br>
+                        <label><input type="checkbox"> JavaScript</label><br>
+                        <label><input type="checkbox"> Python</label>
+                    </p>
+
+                    <!-- Comments textarea -->
+                    <p>
+                        <label for="comentario">Comentarios</label>
+                        <textarea id="comentario" rows="4"></textarea>
+                    </p>
+
+                    <!-- Country select -->
+                    <p>
+                        <label for="pais">País</label>
+                        <select id="pais">
+                            <option>Selecciona un país</option>
+                            <option>España</option>
+                            <option>México</option>
+                            <option>Argentina</option>
+                            <option>Colombia</option>
+                        </select>
+                    </p>
+
+                    <!-- File upload -->
+                    <p>
+                        <label for="archivo">Subir foto</label>
+                        <input type="file" id="archivo">
+                    </p>
+
+                    <!-- Form buttons -->
+                    <button type="submit">Enviar formulario</button>
+                    <button type="reset">Limpiar formulario</button>
+                    <button id="btnAyuda">Ayuda</button>
+                </form>
+            </fieldset>
+        </article>
+
+        <!-- Message paragraph -->
+        <p id="mensaje"></p>
+
+        <!-- Scroll to top button -->
+        <button id="btnArriba">↑ Subir</button>
+
+        <!-- Form summary modal -->
+        <div id="resumenFormulario" class="resumen">
+            <h3>Datos del formulario</h3>
+            <p><strong>Nombre:</strong> <span id="rNombre"></span></p>
+            <p><strong>Email:</strong> <span id="rEmail"></span></p>
+            <p><strong>Contraseña:</strong> <span id="rContrasena"></span></p>
+            <p><strong>Edad:</strong> <span id="rEdad"></span></p>
+            <p><strong>Fecha nacimiento:</strong> <span id="rFecha"></span></p>
+            <p><strong>Género:</strong> <span id="rGenero"></span></p>
+            <p><strong>Intereses:</strong> <span id="rIntereses"></span></p>
+            <p><strong>Comentarios:</strong> <span id="rComentarios"></span></p>
+            <p><strong>País:</strong> <span id="rPais"></span></p>
+            <p><strong>Archivo:</strong> <span id="rArchivo"></span></p>
+            <button id="cerrarResumen">Cerrar</button>
+        </div>
+    </main>
+
+    <!-- Link to external JavaScript -->
+    <script src="../js/script.js"></script>
+</body>
+</html>
